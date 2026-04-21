@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.5s;
+}
+
+/* Dynamic Backgrounds */
+.app.sunny {
+  background: linear-gradient(135deg, #fceabb, #f8b500);
+}
+
+.app.rainy {
+  background: linear-gradient(135deg, #4e54c8, #8f94fb);
+}
+
+.app.cloudy {
+  background: linear-gradient(135deg, #bdc3c7, #2c3e50);
+}
+
+.app.default {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+.card {
+  width: 350px;
+  padding: 20px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  color: white;
+  text-align: center;
+}
+
+.search-box {
+  display: flex;
+  margin: 15px 0;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+}
+
+.search-box button {
+  margin-left: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #00c6ff;
+  color: white;
+  cursor: pointer;
+}
+
+.current img {
+  width: 80px;
+}
+
+.extra {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+/* Forecast */
+.forecast {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.day {
+  min-width: 70px;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.day img {
+  width: 40px;
+}
+
+.error {
+  color: red;
+}
